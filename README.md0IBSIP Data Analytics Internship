@@ -1,6 +1,6 @@
-#  0IBSIP Data Analytics Internship Portfolio
+OIBSIP Data Analytics Internship Portfolio
 
-## About This Repository
+About This Repository
 
 Welcome to my **Data Analytics Internship Portfolio**!
 
@@ -8,19 +8,63 @@ This repository contains the projects completed as part of my Data Analytics int
 
 Each project demonstrates the application of Python and data analytics techniques to real-world datasets and business problems.
 
-## Technologies & Tools
+Technologies & Tools
 
-- **Programming Language:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Data Visualization:** Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn
-- **Natural Language Processing:** NLTK, TextBlob
-- **Development Environment:** Jupyter Notebook
-- **Other Tools:** Git, GitHub, Excel, SQL
+- Programming Language: Python
+- Data Analysis: Pandas, NumPy
+- Data Visualization: Matplotlib, Seaborn
+- Machine Learning: Scikit-learn
+- Natural Language Processing:NLTK, TextBlob
+- Development Environment: Jupyter Notebook
+- Version Control: Git and GitHub
 
-## Internship Projects
+ Internship Projects
 
-### Level 1 – Data Analytics
+ Level 1 – Data Analytics
+
+   Task 1 – Retail Sales Data Analysis (EDA)
+
+    Task 2 – Customer Segmentation Analysis
+
+    Task 3 – Data Cleaning
+
+    Task 4 – Sentiment Analysis
+
+Level 2 – Advanced Data Analytics
+
+   Task 1 – House Price Prediction
+
+   Task 2 – Wine Quality Prediction
+
+   Task 3 – Fraud Detection
+
+   Task 4 – Google Play Store Analysis
+
+   Task 5 – Autocomplete and Autocorrect Data Analytics
+
+Skills Developed
+
+- Data Collection and Exploration
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Data Visualization
+- Machine Learning
+- Natural Language Processing (NLP)
+- Business Insights and Recommendations
+
+
+Fatima Zahrae Aidoun
+
+Aspiring Data Analyst | Big Data & AI Graduate
+
+[GitHub Profile](https://github.com/FatimaZahraeAidoun)lob
+-*Development Environment: Jupyter Notebook
+- Other Tools: Git, GitHub, Excel, SQL
+
+Internship Projects
+
+Level 1 – Data Analytics
 
 | No. | Project | Status |
 |---|---|---|
@@ -29,7 +73,7 @@ Each project demonstrates the application of Python and data analytics technique
 | 03 | Data Cleaning | Planned |
 | 04 | Sentiment Analysis | Planned |
 
-### Level 2 – Advanced Data Analytics
+ Level 2 – Advanced Data Analytics
 
 | No. | Project | Status |
 |---|---|---|
@@ -39,7 +83,7 @@ Each project demonstrates the application of Python and data analytics technique
 | 04 | Google Play Store Analysis | Planned |
 | 05 | Autocomplete and Autocorrect Data Analytics | Planned |
 
-## Skills Developed
+ Skills Developed
 
 - Data Collection and Exploration
 - Data Cleaning and Preprocessing
@@ -51,7 +95,7 @@ Each project demonstrates the application of Python and data analytics technique
 - Natural Language Processing (NLP)
 - Business Insights and Recommendations
 
-## Internship Objectives
+ Internship Objectives
 
 - Complete practical data analytics projects.
 - Strengthen Python and statistical analysis skills.
