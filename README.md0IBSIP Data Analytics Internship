@@ -1,0 +1,72 @@
+#  0IBSIP Data Analytics Internship Portfolio
+
+## About This Repository
+
+Welcome to my **Data Analytics Internship Portfolio**!
+
+This repository contains the projects completed as part of my Data Analytics internship. The main objective is to develop practical skills in data analysis, data cleaning, exploratory data analysis, data visualization, statistical analysis, and machine learning.
+
+Each project demonstrates the application of Python and data analytics techniques to real-world datasets and business problems.
+
+## Technologies & Tools
+
+- **Programming Language:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Natural Language Processing:** NLTK, TextBlob
+- **Development Environment:** Jupyter Notebook
+- **Other Tools:** Git, GitHub, Excel, SQL
+
+## Internship Projects
+
+### Level 1 – Data Analytics
+
+| No. | Project | Status |
+|---|---|---|
+| 01 | [Retail Sales Data Analysis (EDA)](./Project-1-Retail-Sales-EDA/) | In Progress |
+| 02 | Customer Segmentation Analysis | Planned |
+| 03 | Data Cleaning | Planned |
+| 04 | Sentiment Analysis | Planned |
+
+### Level 2 – Advanced Data Analytics
+
+| No. | Project | Status |
+|---|---|---|
+| 01 | House Price Prediction | Planned |
+| 02 | Wine Quality Prediction | Planned |
+| 03 | Fraud Detection | Planned |
+| 04 | Google Play Store Analysis | Planned |
+| 05 | Autocomplete and Autocorrect Data Analytics | Planned |
+
+## Skills Developed
+
+- Data Collection and Exploration
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Data Visualization
+- Customer Segmentation
+- Machine Learning
+- Natural Language Processing (NLP)
+- Business Insights and Recommendations
+
+## Internship Objectives
+
+- Complete practical data analytics projects.
+- Strengthen Python and statistical analysis skills.
+- Apply machine learning algorithms to real-world problems.
+- Build a professional data analytics portfolio.
+- Develop problem-solving and analytical thinking skills.
+
+## Author
+
+**Fatima Zahrae Aidoun**
+
+Aspiring Data Analyst | Big Data & AI Graduate
+
+[GitHub](https://github.com/FatimaZahraeAidoun)
+
+---
+
+*This repository is continuously updated as new internship projects are completed.*
