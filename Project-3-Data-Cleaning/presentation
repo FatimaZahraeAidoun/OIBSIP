@@ -1,0 +1,26 @@
+
+# Project 3 – Data Cleaning
+
+## About This Project
+
+As part of my Data Analytics Internship at OASIS INFOBYTE (OIBSIP), I worked on a Data Cleaning project using the Titanic dataset.
+
+The main objective of this project was to improve data quality through data cleaning and preprocessing techniques using Python.
+
+Throughout this project, I explored the dataset, identified missing values and potential outliers, handled duplicate records, standardized inconsistent data, and corrected data types.
+
+This project allowed me to strengthen my practical skills in data preprocessing and develop a better understanding of the importance of clean and reliable data in data analysis.
+
+## Project Objectives
+
+- Improve dataset quality and consistency.
+- Handle missing values using appropriate techniques.
+- Identify and manage duplicate records.
+- Standardize categorical and textual data.
+- Correct data types.
+- Detect and analyze potential outliers.
+- Prepare a clean dataset for further analysis.
+
+## Technologies Used
+
+Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook
