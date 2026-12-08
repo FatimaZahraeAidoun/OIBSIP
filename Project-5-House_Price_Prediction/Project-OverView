@@ -1,0 +1,65 @@
+# House Price Prediction Using Linear Regression
+
+## Project Overview
+This project uses Machine Learning to predict house prices based on selected property characteristics.
+
+The objective is to explore housing data, prepare relevant features, train a Linear Regression model, and evaluate its predictive performance.
+
+## Dataset
+- **Source:** Kaggle – House Prices: Advanced Regression Techniques
+- **File:** `train.csv`
+- **Rows:** 1,460
+- **Columns:** 81
+- **Target variable:** `SalePrice`
+
+## Technologies Used
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- Jupyter Notebook
+
+## Project Workflow
+1. Data loading and exploration
+2. Descriptive statistics
+3. Missing values and duplicate checks
+4. Data visualization
+5. Feature selection and correlation analysis
+6. Data preprocessing
+7. Train-test split
+8. Linear Regression model training
+9. Prediction and model evaluation
+10. Residual analysis and coefficient interpretation
+
+## Selected Features
+- OverallQual
+- GrLivArea
+- TotalBsmtSF
+- GarageCars
+- GarageArea
+- FullBath
+- BedroomAbvGr
+- YearBuilt
+
+## Model Performance
+
+| Metric | Result |
+|---|---:|
+| MAE | 24,946.90 |
+| MSE | 1,518,191,170.55 |
+| RMSE | 38,963.97 |
+| R² Score | 0.8021 |
+
+The model achieved an R² score of approximately 80.21% on the test dataset.
+
+## Conclusion
+The project demonstrates how Linear Regression can be applied to house price prediction. The results are promising, while further improvements could include categorical feature encoding and testing additional regression algorithms.
+
+## Author
+**Fatima Zahrae Aidoun**
+
+Aspiring Data Analyst | Big Data & Artificial Intelligence
+
+*Turning data into insights, and insights into decisions.*
+
+GitHub: [FatimaZahraeAidoun](https://github.com/FatimaZahraeAidoun)
